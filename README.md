@@ -55,7 +55,7 @@ A partir dessas análises, o dashboard permite uma compreensão mais clara do qu
 * Business Intelligence
 * Arquivos CSV
 
-## 📷 Dashboard
+## 📷 Dashboard Desenvolvidos
 
 ![RH](dashboardrh.png)
 
